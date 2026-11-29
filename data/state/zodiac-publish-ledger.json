@@ -30713,8 +30713,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-11-29T15:26:20.000Z"
+      "status": "sent",
+      "updatedAt": "2026-11-29T15:26:25.409Z",
+      "messageId": "353,",
+      "sentAt": "2026-11-29T15:26:25.405Z"
     }
   }
 }
