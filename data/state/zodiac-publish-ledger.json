@@ -30843,6 +30843,18 @@
       "updatedAt": "2026-11-29T15:27:15.260Z",
       "messageId": "341,",
       "sentAt": "2026-11-29T15:27:15.254Z"
+    },
+    "2026-11-29:capricorn": {
+      "key": "2026-11-29:capricorn",
+      "date": "2026-11-29",
+      "slug": "capricorn",
+      "createdAt": "2026-11-29T15:27:16.851Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-29T15:27:16.851Z"
     }
   }
 }
