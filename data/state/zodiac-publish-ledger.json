@@ -30839,8 +30839,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-11-29T15:27:11.169Z"
+      "status": "sent",
+      "updatedAt": "2026-11-29T15:27:15.260Z",
+      "messageId": "341,",
+      "sentAt": "2026-11-29T15:27:15.254Z"
     }
   }
 }
