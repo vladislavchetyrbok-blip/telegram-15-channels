@@ -30926,6 +30926,18 @@
       "status": "failed",
       "updatedAt": "2026-11-30T18:59:14.248Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-11-30:gemini": {
+      "key": "2026-11-30:gemini",
+      "date": "2026-11-30",
+      "slug": "gemini",
+      "createdAt": "2026-11-30T18:59:15.676Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T18:59:15.676Z"
     }
   }
 }
