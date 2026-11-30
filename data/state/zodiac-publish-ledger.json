@@ -30899,6 +30899,18 @@
       "updatedAt": "2026-11-30T18:58:45.456Z",
       "messageId": "355,",
       "sentAt": "2026-11-30T18:58:45.452Z"
+    },
+    "2026-11-30:aries": {
+      "key": "2026-11-30:aries",
+      "date": "2026-11-30",
+      "slug": "aries",
+      "createdAt": "2026-11-30T18:58:46.920Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T18:58:46.920Z"
     }
   }
 }
