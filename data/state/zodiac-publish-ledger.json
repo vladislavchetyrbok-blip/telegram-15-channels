@@ -30981,6 +30981,18 @@
       "updatedAt": "2026-11-30T19:00:12.832Z",
       "messageId": "347,",
       "sentAt": "2026-11-30T19:00:12.828Z"
+    },
+    "2026-11-30:libra": {
+      "key": "2026-11-30:libra",
+      "date": "2026-11-30",
+      "slug": "libra",
+      "createdAt": "2026-11-30T19:00:14.344Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T19:00:14.344Z"
     }
   }
 }
