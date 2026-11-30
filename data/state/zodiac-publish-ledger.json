@@ -30913,6 +30913,18 @@
       "updatedAt": "2026-11-30T18:58:56.943Z",
       "messageId": "346,",
       "sentAt": "2026-11-30T18:58:56.938Z"
+    },
+    "2026-11-30:taurus": {
+      "key": "2026-11-30:taurus",
+      "date": "2026-11-30",
+      "slug": "taurus",
+      "createdAt": "2026-11-30T18:58:58.543Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T18:58:58.543Z"
     }
   }
 }
