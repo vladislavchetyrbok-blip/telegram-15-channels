@@ -30950,8 +30950,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-11-30T18:59:34.029Z"
+      "status": "sent",
+      "updatedAt": "2026-11-30T18:59:58.221Z",
+      "messageId": "347,",
+      "sentAt": "2026-11-30T18:59:58.216Z"
     }
   }
 }
