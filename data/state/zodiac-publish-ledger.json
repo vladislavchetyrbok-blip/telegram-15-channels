@@ -31023,6 +31023,18 @@
       "updatedAt": "2026-11-30T19:00:45.331Z",
       "messageId": "343,",
       "sentAt": "2026-11-30T19:00:45.326Z"
+    },
+    "2026-11-30:capricorn": {
+      "key": "2026-11-30:capricorn",
+      "date": "2026-11-30",
+      "slug": "capricorn",
+      "createdAt": "2026-11-30T19:00:46.794Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T19:00:46.794Z"
     }
   }
 }
