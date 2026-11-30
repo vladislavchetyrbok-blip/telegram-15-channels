@@ -31033,8 +31033,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-11-30T19:00:46.794Z"
+      "status": "sent",
+      "updatedAt": "2026-11-30T19:00:55.011Z",
+      "messageId": "346,",
+      "sentAt": "2026-11-30T19:00:55.006Z"
     }
   }
 }
