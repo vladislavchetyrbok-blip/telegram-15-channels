@@ -30940,6 +30940,18 @@
       "updatedAt": "2026-11-30T18:59:32.482Z",
       "messageId": "349,",
       "sentAt": "2026-11-30T18:59:32.476Z"
+    },
+    "2026-11-30:cancer": {
+      "key": "2026-11-30:cancer",
+      "date": "2026-11-30",
+      "slug": "cancer",
+      "createdAt": "2026-11-30T18:59:34.029Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-11-30T18:59:34.029Z"
     }
   }
 }
