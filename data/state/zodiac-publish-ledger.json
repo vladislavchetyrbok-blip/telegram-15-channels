@@ -31073,8 +31073,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-02T02:01:47.319Z"
+      "status": "sent",
+      "updatedAt": "2026-12-02T02:01:52.064Z",
+      "messageId": "357,",
+      "sentAt": "2026-12-02T02:01:52.060Z"
     }
   }
 }
