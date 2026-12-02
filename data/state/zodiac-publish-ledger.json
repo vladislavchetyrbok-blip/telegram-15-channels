@@ -31143,8 +31143,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-02T02:02:14.469Z"
+      "status": "sent",
+      "updatedAt": "2026-12-02T02:02:17.938Z",
+      "messageId": "348,",
+      "sentAt": "2026-12-02T02:02:17.932Z"
     }
   }
 }
