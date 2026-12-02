@@ -31203,6 +31203,18 @@
       "updatedAt": "2026-12-02T02:02:38.001Z",
       "messageId": "345,",
       "sentAt": "2026-12-02T02:02:37.997Z"
+    },
+    "2026-12-02:capricorn": {
+      "key": "2026-12-02:capricorn",
+      "date": "2026-12-02",
+      "slug": "capricorn",
+      "createdAt": "2026-12-02T02:02:39.397Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-02T02:02:39.397Z"
     }
   }
 }
