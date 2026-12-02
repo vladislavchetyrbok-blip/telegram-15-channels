@@ -31133,6 +31133,18 @@
       "updatedAt": "2026-12-02T02:02:13.105Z",
       "messageId": "349,",
       "sentAt": "2026-12-02T02:02:13.100Z"
+    },
+    "2026-12-02:leo": {
+      "key": "2026-12-02:leo",
+      "date": "2026-12-02",
+      "slug": "leo",
+      "createdAt": "2026-12-02T02:02:14.469Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-02T02:02:14.469Z"
     }
   }
 }
