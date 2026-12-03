@@ -31353,8 +31353,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-03T06:57:54.556Z"
+      "status": "sent",
+      "updatedAt": "2026-12-03T06:57:58.825Z",
+      "messageId": "350,",
+      "sentAt": "2026-12-03T06:57:58.821Z"
     }
   }
 }
