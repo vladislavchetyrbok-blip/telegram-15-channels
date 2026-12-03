@@ -31297,8 +31297,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-03T06:57:31.015Z"
+      "status": "sent",
+      "updatedAt": "2026-12-03T06:57:35.419Z",
+      "messageId": "353,",
+      "sentAt": "2026-12-03T06:57:35.415Z"
     }
   }
 }
