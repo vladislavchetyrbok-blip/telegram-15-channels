@@ -31483,6 +31483,18 @@
       "updatedAt": "2026-12-04T14:40:36.962Z",
       "messageId": "355,",
       "sentAt": "2026-12-04T14:40:36.955Z"
+    },
+    "2026-12-04:cancer": {
+      "key": "2026-12-04:cancer",
+      "date": "2026-12-04",
+      "slug": "cancer",
+      "createdAt": "2026-12-04T14:40:38.661Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-04T14:40:38.661Z"
     }
   }
 }
