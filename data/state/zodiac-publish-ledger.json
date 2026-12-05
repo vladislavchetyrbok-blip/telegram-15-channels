@@ -31721,6 +31721,18 @@
       "updatedAt": "2026-12-05T15:29:55.165Z",
       "messageId": "354,",
       "sentAt": "2026-12-05T15:29:55.160Z"
+    },
+    "2026-12-05:scorpio": {
+      "key": "2026-12-05:scorpio",
+      "date": "2026-12-05",
+      "slug": "scorpio",
+      "createdAt": "2026-12-05T15:29:56.326Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-05T15:29:56.326Z"
     }
   }
 }
