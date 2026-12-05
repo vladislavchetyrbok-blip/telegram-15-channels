@@ -31749,6 +31749,18 @@
       "updatedAt": "2026-12-05T15:30:03.944Z",
       "messageId": "351,",
       "sentAt": "2026-12-05T15:30:03.938Z"
+    },
+    "2026-12-05:capricorn": {
+      "key": "2026-12-05:capricorn",
+      "date": "2026-12-05",
+      "slug": "capricorn",
+      "createdAt": "2026-12-05T15:30:05.143Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-05T15:30:05.143Z"
     }
   }
 }
