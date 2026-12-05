@@ -31773,8 +31773,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-05T15:30:09.825Z"
+      "status": "sent",
+      "updatedAt": "2026-12-05T15:30:13.090Z",
+      "messageId": "348,",
+      "sentAt": "2026-12-05T15:30:13.084Z"
     }
   }
 }
