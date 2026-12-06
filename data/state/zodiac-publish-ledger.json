@@ -31791,6 +31791,18 @@
       "updatedAt": "2026-12-05T15:30:17.910Z",
       "messageId": "351,",
       "sentAt": "2026-12-05T15:30:17.905Z"
+    },
+    "2026-12-06:zodiac-general": {
+      "key": "2026-12-06:zodiac-general",
+      "date": "2026-12-06",
+      "slug": "zodiac-general",
+      "createdAt": "2026-12-06T15:31:46.611Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-06T15:31:46.611Z"
     }
   }
 }
