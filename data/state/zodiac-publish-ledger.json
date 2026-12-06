@@ -31843,8 +31843,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-06T15:32:02.638Z"
+      "status": "sent",
+      "updatedAt": "2026-12-06T15:32:06.868Z",
+      "messageId": "359,",
+      "sentAt": "2026-12-06T15:32:06.863Z"
     }
   }
 }
