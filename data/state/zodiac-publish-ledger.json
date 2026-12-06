@@ -31941,8 +31941,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-06T15:32:38.578Z"
+      "status": "sent",
+      "updatedAt": "2026-12-06T15:32:42.249Z",
+      "messageId": "356,",
+      "sentAt": "2026-12-06T15:32:42.244Z"
     }
   }
 }
