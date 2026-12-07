@@ -32123,8 +32123,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-07T19:02:51.207Z"
+      "status": "sent",
+      "updatedAt": "2026-12-07T19:02:54.844Z",
+      "messageId": "358,",
+      "sentAt": "2026-12-07T19:02:54.839Z"
     }
   }
 }
