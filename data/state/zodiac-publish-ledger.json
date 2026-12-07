@@ -31983,8 +31983,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-07T19:01:51.956Z"
+      "status": "sent",
+      "updatedAt": "2026-12-07T19:01:56.769Z",
+      "messageId": "367,",
+      "sentAt": "2026-12-07T19:01:56.765Z"
     }
   }
 }
