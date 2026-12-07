@@ -32011,8 +32011,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-07T19:02:04.449Z"
+      "status": "sent",
+      "updatedAt": "2026-12-07T19:02:09.929Z",
+      "messageId": "359,",
+      "sentAt": "2026-12-07T19:02:09.924Z"
     }
   }
 }
