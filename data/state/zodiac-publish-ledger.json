@@ -32043,6 +32043,18 @@
       "updatedAt": "2026-12-07T19:02:22.030Z",
       "messageId": "359,",
       "sentAt": "2026-12-07T19:02:22.023Z"
+    },
+    "2026-12-07:leo": {
+      "key": "2026-12-07:leo",
+      "date": "2026-12-07",
+      "slug": "leo",
+      "createdAt": "2026-12-07T19:02:23.696Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-07T19:02:23.696Z"
     }
   }
 }
