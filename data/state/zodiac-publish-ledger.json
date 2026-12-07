@@ -31997,8 +31997,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-07T19:01:58.480Z"
+      "status": "sent",
+      "updatedAt": "2026-12-07T19:02:02.735Z",
+      "messageId": "358,",
+      "sentAt": "2026-12-07T19:02:02.730Z"
     }
   }
 }
