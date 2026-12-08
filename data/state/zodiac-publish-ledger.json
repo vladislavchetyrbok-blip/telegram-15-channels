@@ -32224,6 +32224,18 @@
       "updatedAt": "2026-12-08T18:05:38.643Z",
       "messageId": "361,",
       "sentAt": "2026-12-08T18:05:38.637Z"
+    },
+    "2026-12-08:leo": {
+      "key": "2026-12-08:leo",
+      "date": "2026-12-08",
+      "slug": "leo",
+      "createdAt": "2026-12-08T18:05:40.221Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-08T18:05:40.221Z"
     }
   }
 }
