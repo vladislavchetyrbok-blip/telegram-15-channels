@@ -32210,6 +32210,18 @@
       "updatedAt": "2026-12-08T18:05:33.323Z",
       "messageId": "363,",
       "sentAt": "2026-12-08T18:05:33.315Z"
+    },
+    "2026-12-08:cancer": {
+      "key": "2026-12-08:cancer",
+      "date": "2026-12-08",
+      "slug": "cancer",
+      "createdAt": "2026-12-08T18:05:34.838Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-08T18:05:34.838Z"
     }
   }
 }
