@@ -32304,8 +32304,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-08T18:06:06.231Z"
+      "status": "sent",
+      "updatedAt": "2026-12-08T18:06:10.282Z",
+      "messageId": "360,",
+      "sentAt": "2026-12-08T18:06:10.274Z"
     }
   }
 }
