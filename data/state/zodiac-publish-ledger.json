@@ -32318,8 +32318,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-08T18:06:12.358Z"
+      "status": "sent",
+      "updatedAt": "2026-12-08T18:06:16.927Z",
+      "messageId": "354,",
+      "sentAt": "2026-12-08T18:06:16.922Z"
     }
   }
 }
