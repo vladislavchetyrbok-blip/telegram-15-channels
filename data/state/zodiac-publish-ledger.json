@@ -32238,6 +32238,18 @@
       "updatedAt": "2026-12-08T18:05:43.820Z",
       "messageId": "360,",
       "sentAt": "2026-12-08T18:05:43.814Z"
+    },
+    "2026-12-08:virgo": {
+      "key": "2026-12-08:virgo",
+      "date": "2026-12-08",
+      "slug": "virgo",
+      "createdAt": "2026-12-08T18:05:45.600Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-08T18:05:45.600Z"
     }
   }
 }
