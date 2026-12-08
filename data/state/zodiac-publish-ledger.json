@@ -32178,8 +32178,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-08T18:05:17.798Z"
+      "status": "sent",
+      "updatedAt": "2026-12-08T18:05:22.005Z",
+      "messageId": "360,",
+      "sentAt": "2026-12-08T18:05:22.000Z"
     }
   }
 }
