@@ -32513,8 +32513,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-09T21:22:11.369Z"
+      "status": "sent",
+      "updatedAt": "2026-12-09T21:22:14.771Z",
+      "messageId": "358,",
+      "sentAt": "2026-12-09T21:22:14.767Z"
     }
   }
 }
