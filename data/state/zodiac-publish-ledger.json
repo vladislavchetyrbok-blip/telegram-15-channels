@@ -32667,8 +32667,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-10T22:23:48.983Z"
+      "status": "sent",
+      "updatedAt": "2026-12-10T22:23:52.335Z",
+      "messageId": "367,",
+      "sentAt": "2026-12-10T22:23:52.332Z"
     }
   }
 }
