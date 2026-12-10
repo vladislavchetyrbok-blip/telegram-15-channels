@@ -32671,6 +32671,18 @@
       "updatedAt": "2026-12-10T22:23:52.335Z",
       "messageId": "367,",
       "sentAt": "2026-12-10T22:23:52.332Z"
+    },
+    "2026-12-11:gemini": {
+      "key": "2026-12-11:gemini",
+      "date": "2026-12-11",
+      "slug": "gemini",
+      "createdAt": "2026-12-10T22:23:53.803Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-10T22:23:53.803Z"
     }
   }
 }
