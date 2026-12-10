@@ -32723,8 +32723,9 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-10T22:24:08.045Z"
+      "status": "failed",
+      "updatedAt": "2026-12-10T22:24:20.573Z",
+      "error": "Child process failed with status 1"
     }
   }
 }
