@@ -32653,8 +32653,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-10T22:23:44.039Z"
+      "status": "sent",
+      "updatedAt": "2026-12-10T22:23:47.558Z",
+      "messageId": "366,",
+      "sentAt": "2026-12-10T22:23:47.554Z"
     }
   }
 }
