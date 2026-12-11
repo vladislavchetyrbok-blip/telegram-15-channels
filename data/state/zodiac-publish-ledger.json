@@ -32866,6 +32866,18 @@
       "updatedAt": "2026-12-11T23:15:10.811Z",
       "messageId": "369,",
       "sentAt": "2026-12-11T23:15:10.806Z"
+    },
+    "2026-12-12:cancer": {
+      "key": "2026-12-12:cancer",
+      "date": "2026-12-12",
+      "slug": "cancer",
+      "createdAt": "2026-12-11T23:15:12.010Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-11T23:15:12.010Z"
     }
   }
 }
