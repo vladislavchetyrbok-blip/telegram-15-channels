@@ -32950,6 +32950,18 @@
       "updatedAt": "2026-12-11T23:15:42.044Z",
       "messageId": "363,",
       "sentAt": "2026-12-11T23:15:42.038Z"
+    },
+    "2026-12-12:capricorn": {
+      "key": "2026-12-12:capricorn",
+      "date": "2026-12-12",
+      "slug": "capricorn",
+      "createdAt": "2026-12-11T23:15:43.238Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-11T23:15:43.238Z"
     }
   }
 }
