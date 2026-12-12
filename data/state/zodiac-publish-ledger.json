@@ -33128,8 +33128,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-12T22:29:07.004Z"
+      "status": "sent",
+      "updatedAt": "2026-12-12T22:29:10.801Z",
+      "messageId": "365,",
+      "sentAt": "2026-12-12T22:29:10.796Z"
     }
   }
 }
