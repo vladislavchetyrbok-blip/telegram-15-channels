@@ -33170,8 +33170,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-12T22:29:21.829Z"
+      "status": "sent",
+      "updatedAt": "2026-12-12T22:29:25.690Z",
+      "messageId": "364,",
+      "sentAt": "2026-12-12T22:29:25.685Z"
     }
   }
 }
