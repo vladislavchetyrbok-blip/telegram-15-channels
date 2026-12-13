@@ -33268,8 +33268,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-13T22:06:34.217Z"
+      "status": "sent",
+      "updatedAt": "2026-12-13T22:06:37.488Z",
+      "messageId": "371,",
+      "sentAt": "2026-12-13T22:06:37.483Z"
     }
   }
 }
