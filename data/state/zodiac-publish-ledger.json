@@ -33300,6 +33300,18 @@
       "updatedAt": "2026-12-13T22:06:47.599Z",
       "messageId": "364,",
       "sentAt": "2026-12-13T22:06:47.594Z"
+    },
+    "2026-12-14:sagittarius": {
+      "key": "2026-12-14:sagittarius",
+      "date": "2026-12-14",
+      "slug": "sagittarius",
+      "createdAt": "2026-12-13T22:06:49.014Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-13T22:06:49.014Z"
     }
   }
 }
