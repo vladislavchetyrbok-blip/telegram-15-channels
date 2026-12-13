@@ -33198,8 +33198,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-13T22:06:09.121Z"
+      "status": "sent",
+      "updatedAt": "2026-12-13T22:06:12.812Z",
+      "messageId": "372,",
+      "sentAt": "2026-12-13T22:06:12.808Z"
     }
   }
 }
