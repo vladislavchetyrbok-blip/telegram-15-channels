@@ -33426,6 +33426,18 @@
       "updatedAt": "2026-12-15T01:21:56.517Z",
       "messageId": "375,",
       "sentAt": "2026-12-15T01:21:56.512Z"
+    },
+    "2026-12-15:leo": {
+      "key": "2026-12-15:leo",
+      "date": "2026-12-15",
+      "slug": "leo",
+      "createdAt": "2026-12-15T01:21:58.130Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-15T01:21:58.130Z"
     }
   }
 }
