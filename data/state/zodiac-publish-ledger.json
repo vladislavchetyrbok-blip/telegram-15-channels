@@ -33548,8 +33548,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-16T02:11:16.935Z"
+      "status": "sent",
+      "updatedAt": "2026-12-16T02:11:21.376Z",
+      "messageId": "385,",
+      "sentAt": "2026-12-16T02:11:21.368Z"
     }
   }
 }
