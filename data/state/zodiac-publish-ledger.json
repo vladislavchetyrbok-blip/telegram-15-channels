@@ -33688,8 +33688,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-16T02:12:10.308Z"
+      "status": "sent",
+      "updatedAt": "2026-12-16T02:12:14.260Z",
+      "messageId": "374,",
+      "sentAt": "2026-12-16T02:12:14.253Z"
     }
   }
 }
