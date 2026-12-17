@@ -33734,6 +33734,18 @@
       "updatedAt": "2026-12-17T12:50:15.799Z",
       "messageId": "387,",
       "sentAt": "2026-12-17T12:50:15.794Z"
+    },
+    "2026-12-17:aries": {
+      "key": "2026-12-17:aries",
+      "date": "2026-12-17",
+      "slug": "aries",
+      "createdAt": "2026-12-17T12:50:19.252Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-17T12:50:19.252Z"
     }
   }
 }
