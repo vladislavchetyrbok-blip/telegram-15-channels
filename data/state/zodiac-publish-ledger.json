@@ -33828,8 +33828,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-17T12:51:19.886Z"
+      "status": "sent",
+      "updatedAt": "2026-12-17T12:51:24.505Z",
+      "messageId": "378,",
+      "sentAt": "2026-12-17T12:51:24.500Z"
     }
   }
 }
