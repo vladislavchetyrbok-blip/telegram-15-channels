@@ -33870,8 +33870,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-17T12:51:36.771Z"
+      "status": "sent",
+      "updatedAt": "2026-12-17T12:51:40.900Z",
+      "messageId": "376,",
+      "sentAt": "2026-12-17T12:51:40.895Z"
     }
   }
 }
