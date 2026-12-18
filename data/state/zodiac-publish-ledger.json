@@ -33986,6 +33986,18 @@
       "updatedAt": "2026-12-18T12:29:49.656Z",
       "messageId": "380,",
       "sentAt": "2026-12-18T12:29:49.651Z"
+    },
+    "2026-12-18:virgo": {
+      "key": "2026-12-18:virgo",
+      "date": "2026-12-18",
+      "slug": "virgo",
+      "createdAt": "2026-12-18T12:29:50.969Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-18T12:29:50.969Z"
     }
   }
 }
