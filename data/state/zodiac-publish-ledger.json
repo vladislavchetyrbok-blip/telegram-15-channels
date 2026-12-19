@@ -34176,8 +34176,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:51:59.784Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:52:02.703Z",
+      "messageId": "381,",
+      "sentAt": "2026-12-19T11:52:02.699Z"
     }
   }
 }
