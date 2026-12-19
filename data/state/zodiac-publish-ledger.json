@@ -34190,8 +34190,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:52:03.965Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:52:09.077Z",
+      "messageId": "382,",
+      "sentAt": "2026-12-19T11:52:09.072Z"
     }
   }
 }
