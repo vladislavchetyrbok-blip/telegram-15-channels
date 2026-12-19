@@ -34218,8 +34218,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:52:15.128Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:52:18.474Z",
+      "messageId": "377,",
+      "sentAt": "2026-12-19T11:52:18.469Z"
     }
   }
 }
