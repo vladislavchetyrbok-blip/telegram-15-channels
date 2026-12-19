@@ -34148,8 +34148,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:51:50.609Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:51:53.827Z",
+      "messageId": "383,",
+      "sentAt": "2026-12-19T11:51:53.823Z"
     }
   }
 }
