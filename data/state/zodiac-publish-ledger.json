@@ -34138,6 +34138,18 @@
       "status": "failed",
       "updatedAt": "2026-12-19T11:51:49.328Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-19:cancer": {
+      "key": "2026-12-19:cancer",
+      "date": "2026-12-19",
+      "slug": "cancer",
+      "createdAt": "2026-12-19T11:51:50.609Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-19T11:51:50.609Z"
     }
   }
 }
