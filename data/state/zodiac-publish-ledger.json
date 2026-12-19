@@ -34260,8 +34260,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:52:29.261Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:52:32.469Z",
+      "messageId": "376,",
+      "sentAt": "2026-12-19T11:52:32.465Z"
     }
   }
 }
