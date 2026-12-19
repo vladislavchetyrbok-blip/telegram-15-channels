@@ -34162,8 +34162,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-19T11:51:55.119Z"
+      "status": "sent",
+      "updatedAt": "2026-12-19T11:51:58.324Z",
+      "messageId": "382,",
+      "sentAt": "2026-12-19T11:51:58.319Z"
     }
   }
 }
