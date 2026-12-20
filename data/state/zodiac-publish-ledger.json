@@ -34320,6 +34320,18 @@
       "updatedAt": "2026-12-20T11:57:19.008Z",
       "messageId": "383,",
       "sentAt": "2026-12-20T11:57:19.004Z"
+    },
+    "2026-12-20:cancer": {
+      "key": "2026-12-20:cancer",
+      "date": "2026-12-20",
+      "slug": "cancer",
+      "createdAt": "2026-12-20T11:57:20.364Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-20T11:57:20.364Z"
     }
   }
 }
