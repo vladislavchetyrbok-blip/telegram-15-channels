@@ -34428,8 +34428,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-20T11:57:53.561Z"
+      "status": "sent",
+      "updatedAt": "2026-12-20T11:57:56.686Z",
+      "messageId": "376,",
+      "sentAt": "2026-12-20T11:57:56.682Z"
     }
   }
 }
