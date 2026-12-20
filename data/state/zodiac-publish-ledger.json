@@ -34400,8 +34400,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-20T11:57:43.873Z"
+      "status": "sent",
+      "updatedAt": "2026-12-20T11:57:47.372Z",
+      "messageId": "379,",
+      "sentAt": "2026-12-20T11:57:47.369Z"
     }
   }
 }
