@@ -34288,8 +34288,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-20T11:57:06.139Z"
+      "status": "sent",
+      "updatedAt": "2026-12-20T11:57:09.453Z",
+      "messageId": "382,",
+      "sentAt": "2026-12-20T11:57:09.449Z"
     }
   }
 }
