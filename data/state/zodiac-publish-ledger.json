@@ -34358,8 +34358,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-20T11:57:29.757Z"
+      "status": "sent",
+      "updatedAt": "2026-12-20T11:57:32.807Z",
+      "messageId": "383,",
+      "sentAt": "2026-12-20T11:57:32.804Z"
     }
   }
 }
