@@ -34623,8 +34623,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-21T14:55:34.962Z"
+      "status": "sent",
+      "updatedAt": "2026-12-21T14:55:38.266Z",
+      "messageId": "380,",
+      "sentAt": "2026-12-21T14:55:38.261Z"
     }
   }
 }
