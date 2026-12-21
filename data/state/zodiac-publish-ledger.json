@@ -34483,8 +34483,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-21T14:54:44.333Z"
+      "status": "sent",
+      "updatedAt": "2026-12-21T14:54:47.801Z",
+      "messageId": "387,",
+      "sentAt": "2026-12-21T14:54:47.795Z"
     }
   }
 }
