@@ -34473,6 +34473,18 @@
       "updatedAt": "2026-12-21T14:54:42.757Z",
       "messageId": "384,",
       "sentAt": "2026-12-21T14:54:42.753Z"
+    },
+    "2026-12-21:taurus": {
+      "key": "2026-12-21:taurus",
+      "date": "2026-12-21",
+      "slug": "taurus",
+      "createdAt": "2026-12-21T14:54:44.333Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-21T14:54:44.333Z"
     }
   }
 }
