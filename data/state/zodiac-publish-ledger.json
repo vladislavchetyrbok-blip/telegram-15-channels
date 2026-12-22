@@ -34778,6 +34778,18 @@
       "status": "failed",
       "updatedAt": "2026-12-22T13:52:07.345Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-22:aquarius": {
+      "key": "2026-12-22:aquarius",
+      "date": "2026-12-22",
+      "slug": "aquarius",
+      "createdAt": "2026-12-22T13:52:09.230Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-22T13:52:09.230Z"
     }
   }
 }
