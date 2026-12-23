@@ -34819,6 +34819,18 @@
       "status": "failed",
       "updatedAt": "2026-12-23T13:33:47.350Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-23:aries": {
+      "key": "2026-12-23:aries",
+      "date": "2026-12-23",
+      "slug": "aries",
+      "createdAt": "2026-12-23T13:33:48.737Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-23T13:33:48.737Z"
     }
   }
 }
