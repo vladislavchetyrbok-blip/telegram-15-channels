@@ -35123,8 +35123,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-24T13:41:05.262Z"
+      "status": "sent",
+      "updatedAt": "2026-12-24T13:41:08.520Z",
+      "messageId": "387,",
+      "sentAt": "2026-12-24T13:41:08.514Z"
     }
   }
 }
