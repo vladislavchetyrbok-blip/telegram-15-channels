@@ -35043,6 +35043,18 @@
       "updatedAt": "2026-12-24T13:40:38.909Z",
       "messageId": "391,",
       "sentAt": "2026-12-24T13:40:38.902Z"
+    },
+    "2026-12-24:cancer": {
+      "key": "2026-12-24:cancer",
+      "date": "2026-12-24",
+      "slug": "cancer",
+      "createdAt": "2026-12-24T13:40:40.335Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-24T13:40:40.335Z"
     }
   }
 }
