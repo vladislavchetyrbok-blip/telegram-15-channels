@@ -35178,8 +35178,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-25T13:31:08.679Z"
+      "status": "sent",
+      "updatedAt": "2026-12-25T13:31:13.085Z",
+      "messageId": "400,",
+      "sentAt": "2026-12-25T13:31:13.080Z"
     }
   }
 }
