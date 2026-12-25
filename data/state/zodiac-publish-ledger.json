@@ -35318,8 +35318,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-25T13:32:01.619Z"
+      "status": "sent",
+      "updatedAt": "2026-12-25T13:32:05.553Z",
+      "messageId": "390,",
+      "sentAt": "2026-12-25T13:32:05.548Z"
     }
   }
 }
