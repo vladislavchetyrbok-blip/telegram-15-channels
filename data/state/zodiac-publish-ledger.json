@@ -35196,6 +35196,18 @@
       "updatedAt": "2026-12-25T13:31:18.779Z",
       "messageId": "392,",
       "sentAt": "2026-12-25T13:31:18.773Z"
+    },
+    "2026-12-25:taurus": {
+      "key": "2026-12-25:taurus",
+      "date": "2026-12-25",
+      "slug": "taurus",
+      "createdAt": "2026-12-25T13:31:20.193Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-25T13:31:20.193Z"
     }
   }
 }
