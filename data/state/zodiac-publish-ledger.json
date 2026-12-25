@@ -35346,8 +35346,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-25T13:32:12.225Z"
+      "status": "sent",
+      "updatedAt": "2026-12-25T13:32:16.429Z",
+      "messageId": "386,",
+      "sentAt": "2026-12-25T13:32:16.423Z"
     }
   }
 }
