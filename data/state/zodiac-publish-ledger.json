@@ -35168,6 +35168,18 @@
       "status": "failed",
       "updatedAt": "2026-12-24T13:41:22.214Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-25:zodiac-general": {
+      "key": "2026-12-25:zodiac-general",
+      "date": "2026-12-25",
+      "slug": "zodiac-general",
+      "createdAt": "2026-12-25T13:31:08.679Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-25T13:31:08.679Z"
     }
   }
 }
