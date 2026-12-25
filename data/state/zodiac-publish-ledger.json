@@ -35280,6 +35280,18 @@
       "updatedAt": "2026-12-25T13:31:50.069Z",
       "messageId": "393,",
       "sentAt": "2026-12-25T13:31:50.064Z"
+    },
+    "2026-12-25:scorpio": {
+      "key": "2026-12-25:scorpio",
+      "date": "2026-12-25",
+      "slug": "scorpio",
+      "createdAt": "2026-12-25T13:31:51.543Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-25T13:31:51.543Z"
     }
   }
 }
