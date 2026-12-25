@@ -35262,8 +35262,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-25T13:31:41.409Z"
+      "status": "sent",
+      "updatedAt": "2026-12-25T13:31:44.916Z",
+      "messageId": "393,",
+      "sentAt": "2026-12-25T13:31:44.909Z"
     }
   }
 }
