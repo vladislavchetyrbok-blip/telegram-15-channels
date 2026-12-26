@@ -35528,8 +35528,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-26T12:50:41.123Z"
+      "status": "sent",
+      "updatedAt": "2026-12-26T12:50:44.739Z",
+      "messageId": "388,",
+      "sentAt": "2026-12-26T12:50:44.735Z"
     }
   }
 }
