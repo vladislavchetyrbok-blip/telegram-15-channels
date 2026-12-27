@@ -35684,6 +35684,18 @@
       "updatedAt": "2026-12-27T13:01:00.226Z",
       "messageId": "394,",
       "sentAt": "2026-12-27T13:01:00.220Z"
+    },
+    "2026-12-27:aquarius": {
+      "key": "2026-12-27:aquarius",
+      "date": "2026-12-27",
+      "slug": "aquarius",
+      "createdAt": "2026-12-27T13:01:01.797Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-27T13:01:01.797Z"
     }
   }
 }
