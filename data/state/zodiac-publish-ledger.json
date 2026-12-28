@@ -35833,8 +35833,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-28T16:18:03.369Z"
+      "status": "sent",
+      "updatedAt": "2026-12-28T16:18:06.961Z",
+      "messageId": "392,",
+      "sentAt": "2026-12-28T16:18:06.956Z"
     }
   }
 }
