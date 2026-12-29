@@ -35961,6 +35961,18 @@
       "status": "failed",
       "updatedAt": "2026-12-29T14:53:39.658Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-29:leo": {
+      "key": "2026-12-29:leo",
+      "date": "2026-12-29",
+      "slug": "leo",
+      "createdAt": "2026-12-29T14:53:42.009Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-29T14:53:42.009Z"
     }
   }
 }
