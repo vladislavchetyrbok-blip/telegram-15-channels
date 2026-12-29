@@ -36013,8 +36013,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-29T14:54:02.076Z"
+      "status": "sent",
+      "updatedAt": "2026-12-29T14:54:06.434Z",
+      "messageId": "394,",
+      "sentAt": "2026-12-29T14:54:06.426Z"
     }
   }
 }
