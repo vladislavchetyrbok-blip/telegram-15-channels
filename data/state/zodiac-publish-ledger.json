@@ -36156,6 +36156,18 @@
       "status": "failed",
       "updatedAt": "2026-12-30T14:02:01.621Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-30:virgo": {
+      "key": "2026-12-30:virgo",
+      "date": "2026-12-30",
+      "slug": "virgo",
+      "createdAt": "2026-12-30T14:02:03.214Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-30T14:02:03.214Z"
     }
   }
 }
