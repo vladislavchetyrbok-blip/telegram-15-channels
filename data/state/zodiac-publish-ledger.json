@@ -36083,8 +36083,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-30T14:01:27.326Z"
+      "status": "sent",
+      "updatedAt": "2026-12-30T14:01:32.555Z",
+      "messageId": "410,",
+      "sentAt": "2026-12-30T14:01:32.549Z"
     }
   }
 }
