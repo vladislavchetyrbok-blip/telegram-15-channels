@@ -36211,6 +36211,18 @@
       "status": "failed",
       "updatedAt": "2026-12-30T14:02:24.192Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-30:capricorn": {
+      "key": "2026-12-30:capricorn",
+      "date": "2026-12-30",
+      "slug": "capricorn",
+      "createdAt": "2026-12-30T14:02:25.593Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-30T14:02:25.593Z"
     }
   }
 }
