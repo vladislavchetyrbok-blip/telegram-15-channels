@@ -36420,6 +36420,18 @@
       "status": "failed",
       "updatedAt": "2026-12-31T14:18:38.820Z",
       "error": "Child process failed with status 1"
+    },
+    "2026-12-31:pisces": {
+      "key": "2026-12-31:pisces",
+      "date": "2026-12-31",
+      "slug": "pisces",
+      "createdAt": "2026-12-31T14:18:40.392Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-31T14:18:40.392Z"
     }
   }
 }
