@@ -36333,8 +36333,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2026-12-31T14:17:56.487Z"
+      "status": "sent",
+      "updatedAt": "2026-12-31T14:18:00.736Z",
+      "messageId": "402,",
+      "sentAt": "2026-12-31T14:18:00.730Z"
     }
   }
 }
