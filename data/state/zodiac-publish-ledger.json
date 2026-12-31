@@ -36393,6 +36393,18 @@
       "updatedAt": "2026-12-31T14:18:27.423Z",
       "messageId": "400,",
       "sentAt": "2026-12-31T14:18:27.414Z"
+    },
+    "2026-12-31:capricorn": {
+      "key": "2026-12-31:capricorn",
+      "date": "2026-12-31",
+      "slug": "capricorn",
+      "createdAt": "2026-12-31T14:18:29.750Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2026-12-31T14:18:29.750Z"
     }
   }
 }
