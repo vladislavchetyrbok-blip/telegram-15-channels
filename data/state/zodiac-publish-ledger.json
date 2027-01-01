@@ -36588,6 +36588,18 @@
       "updatedAt": "2027-01-01T14:51:34.133Z",
       "messageId": "404,",
       "sentAt": "2027-01-01T14:51:34.127Z"
+    },
+    "2027-01-01:aquarius": {
+      "key": "2027-01-01:aquarius",
+      "date": "2027-01-01",
+      "slug": "aquarius",
+      "createdAt": "2027-01-01T14:51:35.642Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-01T14:51:35.642Z"
     }
   }
 }
