@@ -36504,6 +36504,18 @@
       "updatedAt": "2027-01-01T14:51:00.645Z",
       "messageId": "408,",
       "sentAt": "2027-01-01T14:51:00.638Z"
+    },
+    "2027-01-01:leo": {
+      "key": "2027-01-01:leo",
+      "date": "2027-01-01",
+      "slug": "leo",
+      "createdAt": "2027-01-01T14:51:02.173Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-01T14:51:02.173Z"
     }
   }
 }
