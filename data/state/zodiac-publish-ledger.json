@@ -36570,8 +36570,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2027-01-01T14:51:23.438Z"
+      "status": "sent",
+      "updatedAt": "2027-01-01T14:51:27.863Z",
+      "messageId": "402,",
+      "sentAt": "2027-01-01T14:51:27.858Z"
     }
   }
 }
