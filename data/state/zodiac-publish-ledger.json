@@ -36518,6 +36518,18 @@
       "updatedAt": "2027-01-01T14:51:05.916Z",
       "messageId": "404,",
       "sentAt": "2027-01-01T14:51:05.911Z"
+    },
+    "2027-01-01:virgo": {
+      "key": "2027-01-01:virgo",
+      "date": "2027-01-01",
+      "slug": "virgo",
+      "createdAt": "2027-01-01T14:51:07.353Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-01T14:51:07.353Z"
     }
   }
 }
