@@ -36500,8 +36500,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2027-01-01T14:50:56.631Z"
+      "status": "sent",
+      "updatedAt": "2027-01-01T14:51:00.645Z",
+      "messageId": "408,",
+      "sentAt": "2027-01-01T14:51:00.638Z"
     }
   }
 }
