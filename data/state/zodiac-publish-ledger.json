@@ -36602,6 +36602,18 @@
       "updatedAt": "2027-01-01T14:51:39.470Z",
       "messageId": "396,",
       "sentAt": "2027-01-01T14:51:39.465Z"
+    },
+    "2027-01-01:pisces": {
+      "key": "2027-01-01:pisces",
+      "date": "2027-01-01",
+      "slug": "pisces",
+      "createdAt": "2027-01-01T14:51:40.849Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-01T14:51:40.849Z"
     }
   }
 }
