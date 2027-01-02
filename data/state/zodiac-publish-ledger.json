@@ -36756,6 +36756,18 @@
       "updatedAt": "2027-01-02T13:29:26.492Z",
       "messageId": "404,",
       "sentAt": "2027-01-02T13:29:26.486Z"
+    },
+    "2027-01-02:capricorn": {
+      "key": "2027-01-02:capricorn",
+      "date": "2027-01-02",
+      "slug": "capricorn",
+      "createdAt": "2027-01-02T13:29:28.562Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:29:28.562Z"
     }
   }
 }
