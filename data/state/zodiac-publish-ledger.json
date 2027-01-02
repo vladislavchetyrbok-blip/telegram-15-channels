@@ -36658,6 +36658,18 @@
       "updatedAt": "2027-01-02T13:28:49.741Z",
       "messageId": "411,",
       "sentAt": "2027-01-02T13:28:49.734Z"
+    },
+    "2027-01-02:gemini": {
+      "key": "2027-01-02:gemini",
+      "date": "2027-01-02",
+      "slug": "gemini",
+      "createdAt": "2027-01-02T13:28:51.104Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:28:51.104Z"
     }
   }
 }
