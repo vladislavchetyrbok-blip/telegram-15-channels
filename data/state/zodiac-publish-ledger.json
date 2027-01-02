@@ -36616,6 +36616,18 @@
       "updatedAt": "2027-01-01T14:51:44.903Z",
       "messageId": "400,",
       "sentAt": "2027-01-01T14:51:44.898Z"
+    },
+    "2027-01-02:zodiac-general": {
+      "key": "2027-01-02:zodiac-general",
+      "date": "2027-01-02",
+      "slug": "zodiac-general",
+      "createdAt": "2027-01-02T13:28:35.160Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:28:35.160Z"
     }
   }
 }
