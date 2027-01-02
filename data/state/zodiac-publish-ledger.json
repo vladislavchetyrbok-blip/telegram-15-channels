@@ -36710,8 +36710,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2027-01-02T13:29:07.377Z"
+      "status": "sent",
+      "updatedAt": "2027-01-02T13:29:10.863Z",
+      "messageId": "409,",
+      "sentAt": "2027-01-02T13:29:10.856Z"
     }
   }
 }
