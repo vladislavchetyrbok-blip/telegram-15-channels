@@ -36668,8 +36668,10 @@
       "source": "pipeline",
       "mediaSuppressed": false,
       "suppressionReason": null,
-      "status": "locked",
-      "updatedAt": "2027-01-02T13:28:51.104Z"
+      "status": "sent",
+      "updatedAt": "2027-01-02T13:28:54.776Z",
+      "messageId": "408,",
+      "sentAt": "2027-01-02T13:28:54.770Z"
     }
   }
 }
