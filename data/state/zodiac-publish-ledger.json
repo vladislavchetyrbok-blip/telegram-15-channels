@@ -36714,6 +36714,18 @@
       "updatedAt": "2027-01-02T13:29:10.863Z",
       "messageId": "409,",
       "sentAt": "2027-01-02T13:29:10.856Z"
+    },
+    "2027-01-02:libra": {
+      "key": "2027-01-02:libra",
+      "date": "2027-01-02",
+      "slug": "libra",
+      "createdAt": "2027-01-02T13:29:12.364Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:29:12.364Z"
     }
   }
 }
