@@ -36700,6 +36700,18 @@
       "updatedAt": "2027-01-02T13:29:05.832Z",
       "messageId": "406,",
       "sentAt": "2027-01-02T13:29:05.827Z"
+    },
+    "2027-01-02:virgo": {
+      "key": "2027-01-02:virgo",
+      "date": "2027-01-02",
+      "slug": "virgo",
+      "createdAt": "2027-01-02T13:29:07.377Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:29:07.377Z"
     }
   }
 }
