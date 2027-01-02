@@ -36630,6 +36630,18 @@
       "updatedAt": "2027-01-02T13:28:38.872Z",
       "messageId": "416,",
       "sentAt": "2027-01-02T13:28:38.866Z"
+    },
+    "2027-01-02:aries": {
+      "key": "2027-01-02:aries",
+      "date": "2027-01-02",
+      "slug": "aries",
+      "createdAt": "2027-01-02T13:28:40.260Z",
+      "mediaMode": "image",
+      "source": "pipeline",
+      "mediaSuppressed": false,
+      "suppressionReason": null,
+      "status": "locked",
+      "updatedAt": "2027-01-02T13:28:40.260Z"
     }
   }
 }
